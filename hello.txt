@@ -1,3 +1,3 @@
 Hi My name is Chandru
 Role : DevOps
-Dept : It
+Dept : CSE
